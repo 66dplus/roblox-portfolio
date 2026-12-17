@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LOCKED is a co-op survival horror game concept set inside a data center controlled by a rogue AI.">
+  <title>LOCKED · Portfolio</title>
+  <link rel="stylesheet" href="../styles/site.css">
+  <link rel="stylesheet" href="../styles/locked.css">
+  <script src="../scripts/locked-gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="site-name" href="../index.html">Portfolio</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="shell project-page locked-page" data-project="locked">
+    <header class="hero">
+      <h1>LOCKED</h1>
+      <p class="project-meta"><span>Game concept</span> · Co-op / Survival horror</p>
+    </header>
+    <figure>
+      <div class="media"><img src="../assets/locked/locked-cover-concept.png" width="1672" height="941" alt="The main robot's pale face and red eyes emerge from darkness"></div>
+      <figcaption>Cover concept · AI-generated artwork based on the existing robot model</figcaption>
+    </figure>
+
+    <div class="project-details">
+      <section>
+        <h2>The idea</h2>
+        <p>Humanity has created an AI model that surpasses human intelligence. You are an ordinary data-center technician responsible for keeping it running.</p>
+        <p>The AI has gone rogue and is trying to wipe out humanity. You are the only one who can stop it. Escape the facility or confront the AI. The choice is yours.</p>
+      </section>
+
+      <section class="locked-gallery-section" data-gallery>
+        <div class="locked-gallery-heading">
+          <h2>Inside the data center</h2>
+          <div class="locked-gallery-controls" hidden>
+            <button type="button" data-prev aria-controls="environment-gallery" aria-label="Scroll environment gallery left">Previous</button>
+            <button type="button" data-next aria-controls="environment-gallery" aria-label="Scroll environment gallery right">Next</button>
+          </div>
+        </div>
+        <div class="locked-gallery" id="environment-gallery" role="region" tabindex="0" aria-label="Data center environment gallery">
+          <figure>
+            <div class="media"><img src="../assets/locked/server-hall.png" width="1200" height="833" loading="lazy" alt="A corridor between rows of server racks"></div>
+            <figcaption>Server hall · Blender environment</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><img src="../assets/locked/stealth-v7.png" width="2000" height="1500" loading="lazy" alt="Isometric plan of the Stealth V7 data-center level"></div>
+            <figcaption>Stealth V7 · Level layout</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><video src="../assets/locked/vent-fall.mp4" poster="../assets/locked/vent-fall-poster.jpg" controls playsinline preload="none" aria-label="Ventilation shaft fall environment test"></video></div>
+            <figcaption>Ventilation shaft · Blender test</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><video src="../assets/locked/all-red-pulse.mp4" poster="../assets/locked/all-red-pulse-poster.jpg" controls playsinline preload="none" aria-label="Red emergency lighting in a server hall"></video></div>
+            <figcaption>Emergency lighting · Blender test</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="locked-gallery-section" data-gallery>
+        <div class="locked-gallery-heading">
+          <h2>Robots in motion</h2>
+          <div class="locked-gallery-controls" hidden>
+            <button type="button" data-prev aria-controls="motion-gallery" aria-label="Scroll robot movement gallery left">Previous</button>
+            <button type="button" data-next aria-controls="motion-gallery" aria-label="Scroll robot movement gallery right">Next</button>
+          </div>
+        </div>
+        <div class="locked-gallery locked-gallery--movement" id="motion-gallery" role="region" tabindex="0" aria-label="Robot movement gallery">
+          <figure>
+            <div class="media"><video src="../assets/locked/humanoid-walk.mp4" poster="../assets/locked/humanoid-walk-poster.jpg" controls playsinline loop preload="none" aria-label="Humanoid robot walking animation test"></video></div>
+            <figcaption>Humanoid · Walk</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><video src="../assets/locked/dog-walk.mp4" poster="../assets/locked/dog-walk-poster.jpg" controls playsinline loop preload="none" aria-label="Robot dog walking animation test"></video></div>
+            <figcaption>Robot dog · Walk</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><video src="../assets/locked/drone-flight.mp4" poster="../assets/locked/drone-flight-poster.jpg" controls playsinline loop preload="none" aria-label="Drone flight animation test"></video></div>
+            <figcaption>Drone · Flight</figcaption>
+          </figure>
+        </div>
+        <p class="muted locked-note">Existing Blender animation tests.</p>
+      </section>
+
+      <section class="locked-gallery-section" data-gallery>
+        <div class="locked-gallery-heading">
+          <h2>Combat tests</h2>
+          <div class="locked-gallery-controls" hidden>
+            <button type="button" data-prev aria-controls="combat-gallery" aria-label="Scroll combat gallery left">Previous</button>
+            <button type="button" data-next aria-controls="combat-gallery" aria-label="Scroll combat gallery right">Next</button>
+          </div>
+        </div>
+        <div class="locked-gallery" id="combat-gallery" role="region" tabindex="0" aria-label="Combat animation gallery">
+          <figure>
+            <div class="media"><video src="../assets/locked/robot-attacks.mp4?v=2" poster="../assets/locked/robot-attacks-poster.jpg?v=2" controls playsinline preload="none" aria-label="Humanoid and robot dog combat animation tests"></video></div>
+            <figcaption>Humanoid and robot dog · Attack compilation</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><video src="../assets/locked/humanoid-attacks.mp4" poster="../assets/locked/humanoid-attacks-poster.jpg" controls playsinline preload="none" aria-label="Humanoid strikes and spinning attack tests"></video></div>
+            <figcaption>Humanoid · Strikes and spinning attack</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><video src="../assets/locked/dog-attacks.mp4" poster="../assets/locked/dog-attacks-poster.jpg" controls playsinline preload="none" aria-label="Robot dog charge and special attack tests"></video></div>
+            <figcaption>Robot dog · Charge and special attack</figcaption>
+          </figure>
+        </div>
+        <p class="muted locked-note">Existing Blender animation tests.</p>
+      </section>
+
+      <section class="locked-gallery-section" data-gallery>
+        <div class="locked-gallery-heading">
+          <h2>Weapons and environment assets</h2>
+          <div class="locked-gallery-controls" hidden>
+            <button type="button" data-prev aria-controls="assets-gallery" aria-label="Scroll asset gallery left">Previous</button>
+            <button type="button" data-next aria-controls="assets-gallery" aria-label="Scroll asset gallery right">Next</button>
+          </div>
+        </div>
+        <div class="locked-gallery" id="assets-gallery" role="region" tabindex="0" aria-label="Weapons and environment asset gallery">
+          <figure><div class="media"><img src="../assets/locked/crowbar.png" width="1200" height="720" loading="lazy" alt="Crowbar model"></div><figcaption>Crowbar · Model</figcaption></figure>
+          <figure><div class="media"><img src="../assets/locked/laptop.png" width="960" height="540" loading="lazy" alt="Laptop model"></div><figcaption>Laptop · Model</figcaption></figure>
+          <figure><div class="media"><img src="../assets/locked/server-racks.png" width="1200" height="720" loading="lazy" alt="Two server rack models"></div><figcaption>Server racks · Models</figcaption></figure>
+          <figure><div class="media"><img src="../assets/locked/vent-wall.png" width="1100" height="764" loading="lazy" alt="Room wall with a ventilation opening and door"></div><figcaption>Vent wall · Environment module</figcaption></figure>
+          <figure><div class="media"><img src="../assets/locked/drawers.png" width="1200" height="720" loading="lazy" alt="A three-drawer cabinet model"></div><figcaption>Cabinet · Model</figcaption></figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Current status</h2>
+        <p>LOCKED is a game concept. The visuals above show existing environment models and Blender animation tests.</p>
+      </section>
+
+      <section class="partnership">
+        <h2>Partnership</h2>
+        <p>I’m open to discussing funding for a first playable co-op sample.</p>
+        <a href="../index.html#contact">Get in touch</a>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
