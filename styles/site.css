@@ -255,8 +255,30 @@ p + p {
 .contact-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.35rem 1.5rem;
   margin-top: 0.75rem;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.contact-copy {
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--rule);
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.contact-copy:hover {
+  color: var(--text);
+  border-color: var(--text);
 }
 
 .project-details {

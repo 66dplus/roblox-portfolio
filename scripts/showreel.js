@@ -83,4 +83,16 @@
   dialog?.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();
   });
+
+  for (const button of document.querySelectorAll('.contact-copy')) {
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        button.textContent = 'Copied';
+      } catch {
+        button.textContent = 'Select and copy';
+      }
+      window.setTimeout(() => { button.textContent = 'Copy'; }, 1600);
+    });
+  }
 })();
