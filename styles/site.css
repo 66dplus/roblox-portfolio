@@ -252,6 +252,13 @@ p + p {
   font-size: 0.8125rem;
 }
 
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+  margin-top: 0.75rem;
+}
+
 .project-details {
   display: grid;
   gap: 1.75rem;
